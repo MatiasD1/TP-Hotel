@@ -1,0 +1,115 @@
+.bordeSwiper2 {
+  padding: 20px; 
+  margin: auto; 
+  max-width: 1200px; 
+  position: relative;
+}
+
+.swiper-container2 {
+  max-width: 900px;
+  margin: auto;
+  position: relative; 
+  border: solid 2px white;
+  padding: 10px;
+
+  .slide-image {
+    width: 100%;
+    height: 600px;
+    object-fit: cover; 
+  }
+
+  .swiper-button-custom {
+    position: absolute;
+    top: 50%;
+    width: 40px;
+    height: 40px;
+    cursor: pointer;
+    transform: translateY(-50%);
+    z-index: 10;
+    transition: opacity 0.15s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    color: $Componentes;
+    text-align: center;
+    background: 0 0;
+    border: 0;
+    opacity: 0.5;
+
+    &:hover {
+      opacity: 100;
+    }
+  }
+
+  .swiper-button-prev-custom {
+    left: 10px;
+  }
+
+  .swiper-button-next-custom {
+    right: 10px;
+  }
+}
+
+.carousel-control-next,
+.carousel-control-prev {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 15%;
+  padding: 0;
+  color: $Componentes;
+  text-align: center;
+  background: 0 0;
+  border: 0;
+  opacity: 0.5;
+  transition: opacity 0.15s ease;
+}
+
+/* Media Queries */
+
+@media (max-width: 767px) {
+  .swiper-container2 {
+    max-width: 100%;
+    padding: 5px; 
+    .slide-image {
+      height: 250px;
+    }
+    .swiper-button-custom {
+      width: 30px;
+      height: 30px;
+    }
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1024px) {
+  .swiper-container2 {
+    max-width: 600px;
+    padding: 8px;
+    .slide-image {
+      height: 400px;
+    }
+    .swiper-button-custom {
+      width: 35px;
+      height: 35px;
+    }
+  }
+}
+
+@media (min-width: 1025px) {
+  .swiper-container2 {
+    max-width: 1000px !important;
+    padding: 10px;
+    .slide-image {
+      height: 500px;
+    }
+    .swiper-button-custom {
+      width: 40px;
+      height: 40px;
+    }
+  }
+}
